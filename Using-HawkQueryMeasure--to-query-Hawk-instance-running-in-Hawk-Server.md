@@ -30,4 +30,6 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 
 * Open Measure Platform: [http://194.2.241.244/measure/#/measure](http://194.2.241.244/measure/#/measure)
 
-* On Measure > Measures Catalogue, deploy Measure by clicking ![](images/deployicon.png)
+* On Measure > Measures Catalogue, deploy Measure by clicking ![](images/deployMeasure.png)
+
+![](images/deployicon.png)
