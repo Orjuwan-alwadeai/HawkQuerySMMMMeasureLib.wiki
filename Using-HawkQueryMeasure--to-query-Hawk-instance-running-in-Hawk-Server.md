@@ -9,11 +9,11 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 
 |Scope Property Name| Type| Optional / Required| Description |
 |-------------------|-----|--------------------|-------------|
-|“serverUrl“| STRING| Required| Server URL| 
-|“username“| STRING| Optional| Server username| 
-|“password“| STRING| Optional|  Server password|
+|“serverUrl“| STRING| Required| Server URL.| 
+|“username“| STRING| Optional| Server username.| 
+|“password“| STRING| Optional|  Server password.|
 |“instanceName“| STRING| Required|  The name of the Hawk instance.|
-|“queryLanguage“| STRING| Optional| The name of the query language used (e.g. EOL, OCL).|
+|“queryLanguage“| STRING| Optional| The name of the query language used.|
 |“Query“| STRING| Required| The query to be executed.|
 |“defaultNames“| STRING| Optional| The default namespaces to be used to resolve ambiguous unqualified types.|
 |“filePatterns“| STRING| Optional| The file patterns for the query (e.g. *.uml).|
