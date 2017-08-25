@@ -33,3 +33,25 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 * On Measure > Measures Catalogue, deploy Measure by clicking ![](images/deployicon.png)
 
 ![](images/deployMeasure.png)
+
+
+* Choose Measure package and click upload Measure
+![](images/uploadMeasure.png)
+
+
+4.	Create an instance of the HawkQueryMeasure
+*	On Measure > Measures Instance, choose project and click on the add icon
+![](images/addMeasureInstance.png)
+*	Choose HawkQueryMeasure from Base Measure dropdown menu
+*	Fill/Edit Measure fields if needed
+*	Define the Scheduling period of the measure (in ms)
+
+![](images/editMeasureInstance.png)
+
+*	Save measure instance
+
+![](images/measureInstanceSaved.png)
+
+5.	Test the created measure instance using (Test the measure  ![](images/testicon.png), Execute the measure once ![](images/execonceicon.png), or Enable measure scheduling ![](images/scheduleicon.png))
+
+![](images/measureResult.png)
