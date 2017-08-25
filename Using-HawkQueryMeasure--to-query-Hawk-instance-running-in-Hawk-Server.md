@@ -24,11 +24,11 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 |“includeReferences“| STRING| Optional| Whether to include references (true) or not (false) in model element results.|
 |“repository“| STRING| Optional|  The repository for the query (or * for all repositories).|
 
-#### 3.	Deploy the measure to the Measure platform. 
+#### 3.	Deploy HawkQueryMeasure to the Measure platform. 
 
 * Open Measure Platform: [http://194.2.241.244/measure/#/measure](http://194.2.241.244/measure/#/measure)
 
-* On Measure > Measures Catalogue, deploy Measure by clicking ![](images/deployicon.png)
+* On Measure > Measures Catalogue, deploy HawkQueryMeasure by clicking ![](images/deployicon.png)
 
 ![](images/deployMeasure.png)
 
@@ -39,8 +39,8 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 *	On Measure > Measures Instance, choose project and click on the add icon
 ![](images/addMeasureInstance.png)
 *	Choose HawkQueryMeasure from Base Measure drop-down menu
-*	Fill/Edit Measure fields if needed
-*	Define the Scheduling period of the measure (in ms)
+*	Fill/Edit HawkQueryMeasure fields if needed
+*	Define the Scheduling period (in ms)
 
 ![](images/editMeasureInstance.png)
 
