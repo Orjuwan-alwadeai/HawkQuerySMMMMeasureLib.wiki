@@ -1,6 +1,6 @@
-## 1.	Download [HawkQueryMeasure.zip](https://github.com/Orjuwan-alwadeai/HawkQuerySMMMMeasureLib/files/1240413/HawkQueryMeasure.zip)
+### 1.	Download [HawkQueryMeasure.zip](https://github.com/Orjuwan-alwadeai/HawkQuerySMMMMeasureLib/files/1240413/HawkQueryMeasure.zip)
 
-## 2.	Edit MeasureMetadata.xml ‘scopeProperties’ section to include required information to execute query
+### 2.	Edit MeasureMetadata.xml ‘scopeProperties’ section to include required information to execute query
 (scopeProperties can also be edited using the web interface provided by Measure platform see XXXX)
 
 
@@ -26,7 +26,7 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 |“repository“| STRING| Optional| The repository for the query (or * for all repositories).| None (null)|
 
 
-## 3.	Deploy the measure to the Measure platform. 
+### 3.	Deploy the measure to the Measure platform. 
 
 * Open Measure Platform: [http://194.2.241.244/measure/#/measure](http://194.2.241.244/measure/#/measure)
 
@@ -39,7 +39,7 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 ![](images/uploadMeasure.png)
 
 
-## 4.	Create an instance of the HawkQueryMeasure
+### 4.	Create an instance of the HawkQueryMeasure
 *	On Measure > Measures Instance, choose project and click on the add icon
 ![](images/addMeasureInstance.png)
 *	Choose HawkQueryMeasure from Base Measure dropdown menu
@@ -52,6 +52,6 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 
 ![](images/measureInstanceSaved.png)
 
-## 5.	Test the created measure instance using (Test the measure  ![](images/testicon.png), Execute the measure once ![](images/execonceicon.png), or Enable measure scheduling ![](images/scheduleicon.png))
+### 5.	Test the created measure instance using (Test the measure  ![](images/testicon.png), Execute the measure once ![](images/execonceicon.png), or Enable measure scheduling ![](images/scheduleicon.png))
 
 ![](images/measureResult.png)
