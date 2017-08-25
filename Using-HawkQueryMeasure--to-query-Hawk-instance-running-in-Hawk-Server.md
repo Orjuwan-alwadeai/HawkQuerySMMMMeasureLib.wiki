@@ -13,7 +13,7 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 |“username“| STRING| Optional| None (null)| Server username| 
 |“password“| STRING| Optional| None (null)| Server password|
 |“instanceName“| STRING| Required| None (null)| The name of the Hawk instance.|
-|“queryLanguage“| STRING| Optional| "org.hawk.epsilon.emc.EOLQueryEngine"| The name of the query language used (e.g. EOL, OCL).|
+|“queryLanguage“| STRING| Optional| | The name of the query language used (e.g. EOL, OCL).|
 |“Query“| STRING| Required| None (null)| The query to be executed.|
 |“defaultNames“| STRING| Optional| None (null) | The default namespaces to be used to resolve ambiguous unqualified types.|
 |“filePatterns“| STRING| Optional| None (null) | The file patterns for the query (e.g. *.uml).|
