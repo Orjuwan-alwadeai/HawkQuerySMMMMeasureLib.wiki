@@ -3,7 +3,7 @@
 #### 2.	Edit MeasureMetadata.xml ‘scopeProperties’ section to include required information to execute query
 (scopeProperties can also be edited using the web interface provided by Measure platform to [edit Measure Instance](images/editMeasureInstance.png))
 
-![](images/measureDataLocation.png)
+![MeasureMetadata.xl](images/measureDataLocation.png)
 
 The following table lists the scope properties that are needed for HawkQueryMeasure:
 
@@ -59,4 +59,4 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 
 ![](images/measurecollectmenu.png)
 
-![](images/measureLogs.png)
+![Measure Logs Page](images/measureLogs.png)
