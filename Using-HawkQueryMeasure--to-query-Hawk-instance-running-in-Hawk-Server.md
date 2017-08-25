@@ -7,22 +7,22 @@
 
 The following table lists the scope properties that are needed for HawkQueryMeasure:
 
-|Scope Property Name| Type| Optional/Required| Description| Default value|
-|-------------------|-----|------------------|------------|--------------|
-|“serverUrl“| STRING| Required| Server URL| None (null)|
-|“username“| STRING| Optional| Server username| None (null)|
-|“password“| STRING| Optional| Server password| None (null)|
-|“instanceName“| STRING| Required| The name of the Hawk instance.| None (null)|
-|“queryLanguage“| STRING| Optional| The name of the query language used (e.g. EOL, OCL).| "org.hawk.epsilon.emc.EOLQueryEngine"|
-|“Query“| STRING| Required| The query to be executed.| None (null)|
-|“defaultNames“| STRING| Optional| The default namespaces to be used to resolve ambiguous unqualified types.| None (null)|
-|“filePatterns“| STRING| Optional| The file patterns for the query (e.g. *.uml).| None (null)|
-|“includeAttributes“| STRING| Optional| Whether to include attributes (true) or not (false) in model element results.| “true”|
-|“includeContained“| STRING| Optional| Whether to include all the child elements of the model element results (true) or not (false).| “true”|
-|“includeDerived“| STRING| Optional| Whether to include derived attributes (true) or not (false) in model element results.| “true”|
-|“includeNodeIDs“| STRING| Optional| Whether to include node IDs (true) or not (false) in model element results.| “false”|
-|“includeReferences“| STRING| Optional| Whether to include references (true) or not (false) in model element results.| “true”|
-|“repository“| STRING| Optional| The repository for the query (or * for all repositories).| None (null)|
+|Scope Property Name| Type| Optional/Required| Default value | Description |
+|-------------------|-----|------------------|---------------|-------------|
+|“serverUrl“| STRING| Required| None (null)| Server URL| 
+|“username“| STRING| Optional| None (null)| Server username| 
+|“password“| STRING| Optional| None (null)| Server password|
+|“instanceName“| STRING| Required| None (null)| The name of the Hawk instance.|
+|“queryLanguage“| STRING| Optional| "org.hawk.epsilon.emc.EOLQueryEngine"| The name of the query language used (e.g. EOL, OCL).|
+|“Query“| STRING| Required| None (null)| The query to be executed.|
+|“defaultNames“| STRING| Optional| None (null) | The default namespaces to be used to resolve ambiguous unqualified types.|
+|“filePatterns“| STRING| Optional| None (null) | The file patterns for the query (e.g. *.uml).|
+|“includeAttributes“| STRING| Optional| “true” | Whether to include attributes (true) or not (false) in model element results.|
+|“includeContained“| STRING| Optional| “true”| Whether to include all the child elements of the model element results (true) or not (false).|
+|“includeDerived“| STRING| Optional| “true”| Whether to include derived attributes (true) or not (false) in model element results.|
+|“includeNodeIDs“| STRING| Optional| “false”| Whether to include node IDs (true) or not (false) in model element results.|
+|“includeReferences“| STRING| Optional| “true”| Whether to include references (true) or not (false) in model element results.|
+|“repository“| STRING| Optional|  None (null)|The repository for the query (or * for all repositories).|
 
 #### 3.	Deploy the measure to the Measure platform. 
 
@@ -53,6 +53,7 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 ![](images/measureResult.png)
 
 * You can also view Measurement execution results in Measure Log on Platform->Measure Collect
+
 ![](images/measurecollectmenu.png)
 
 ![](images/measureLogs.png)
