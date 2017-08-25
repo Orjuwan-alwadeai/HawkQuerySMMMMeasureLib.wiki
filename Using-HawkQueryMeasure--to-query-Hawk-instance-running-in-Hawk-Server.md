@@ -7,22 +7,22 @@
 
 The following table lists the scope properties that are needed for HawkQueryMeasure:
 
-|Scope Property Name| Type| Optional / Required| Default value | Description |
+|Scope Property Name| Type| Optional / Required| Description |
 |-------------------|-----|------------------|---------------|-------------|
-|“serverUrl“| STRING| Required| None (null)| Server URL| 
-|“username“| STRING| Optional| None (null)| Server username| 
-|“password“| STRING| Optional| None (null)| Server password|
-|“instanceName“| STRING| Required| None (null)| The name of the Hawk instance.|
-|“queryLanguage“| STRING| Optional| | The name of the query language used (e.g. EOL, OCL).|
-|“Query“| STRING| Required| None (null)| The query to be executed.|
-|“defaultNames“| STRING| Optional| None (null) | The default namespaces to be used to resolve ambiguous unqualified types.|
-|“filePatterns“| STRING| Optional| None (null) | The file patterns for the query (e.g. *.uml).|
-|“includeAttributes“| STRING| Optional| “true” | Whether to include attributes (true) or not (false) in model element results.|
-|“includeContained“| STRING| Optional| “true”| Whether to include all the child elements of the model element results (true) or not (false).|
-|“includeDerived“| STRING| Optional| “true”| Whether to include derived attributes (true) or not (false) in model element results.|
-|“includeNodeIDs“| STRING| Optional| “false”| Whether to include node IDs (true) or not (false) in model element results.|
-|“includeReferences“| STRING| Optional| “true”| Whether to include references (true) or not (false) in model element results.|
-|“repository“| STRING| Optional|  None (null)|The repository for the query (or * for all repositories).|
+|“serverUrl“| STRING| Required| Server URL| 
+|“username“| STRING| Optional| Server username| 
+|“password“| STRING| Optional|  Server password|
+|“instanceName“| STRING| Required|  The name of the Hawk instance.|
+|“queryLanguage“| STRING| Optional| The name of the query language used (e.g. EOL, OCL).|
+|“Query“| STRING| Required| The query to be executed.|
+|“defaultNames“| STRING| Optional| The default namespaces to be used to resolve ambiguous unqualified types.|
+|“filePatterns“| STRING| Optional| The file patterns for the query (e.g. *.uml).|
+|“includeAttributes“| STRING| Optional| Whether to include attributes (true) or not (false) in model element results.|
+|“includeContained“| STRING| Optional| Whether to include all the child elements of the model element results (true) or not (false).|
+|“includeDerived“| STRING| Optional| Whether to include derived attributes (true) or not (false) in model element results.|
+|“includeNodeIDs“| STRING| Optional| Whether to include node IDs (true) or not (false) in model element results.|
+|“includeReferences“| STRING| Optional| Whether to include references (true) or not (false) in model element results.|
+|“repository“| STRING| Optional|  The repository for the query (or * for all repositories).|
 
 #### 3.	Deploy the measure to the Measure platform. 
 
