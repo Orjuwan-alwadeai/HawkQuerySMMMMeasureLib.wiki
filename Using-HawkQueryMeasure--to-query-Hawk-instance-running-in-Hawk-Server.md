@@ -8,7 +8,7 @@
 The following table lists the scope properties that are needed for HawkQueryMeasure:
 
 |Scope Property Name| Type| Optional / Required| Description |
-|-------------------|-----|------------------|---------------|-------------|
+|-------------------|-----|--------------------|-------------|
 |“serverUrl“| STRING| Required| Server URL| 
 |“username“| STRING| Optional| Server username| 
 |“password“| STRING| Optional|  Server password|
