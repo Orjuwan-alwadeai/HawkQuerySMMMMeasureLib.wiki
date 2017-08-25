@@ -48,10 +48,9 @@ The following table lists the scope properties that are needed for HawkQueryMeas
 
 ![](images/measureInstanceSaved.png)
 
-#### 5.	Test the created measure instance using 
-(Test the measure  ![](images/testicon.png), 
-Execute the measure once ![](images/execonceicon.png), 
-or Enable measure scheduling ![](images/scheduleicon.png))
+#### 5.	Test the created measure instance using (Test the measure  ![](images/testicon.png) , 
+Execute the measure once ![](images/execonceicon.png) , 
+or Enable measure scheduling ![](images/scheduleicon.png) )
 
 ![](images/measureResult.png)
 
