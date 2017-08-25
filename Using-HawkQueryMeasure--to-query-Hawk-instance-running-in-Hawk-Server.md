@@ -1,7 +1,7 @@
 #### 1.	Download [HawkQueryMeasure.zip](https://github.com/Orjuwan-alwadeai/HawkQuerySMMMMeasureLib/files/1240413/HawkQueryMeasure.zip)
 
 #### 2.	Edit MeasureMetadata.xml ‘scopeProperties’ section to include required information to execute query
-(scopeProperties can also be edited using the web interface provided by Measure platform see XXXX)
+(scopeProperties can also be edited using the web interface provided by Measure platform see [here](images/measurecollectmenu.png))
 
 ![](images/measureDataLocation.png)
 
